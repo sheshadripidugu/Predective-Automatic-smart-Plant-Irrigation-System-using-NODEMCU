@@ -1,7 +1,7 @@
 
-#define BLYNK_TEMPLATE_ID   "TMPL3PQWajbPe"
-#define BLYNK_TEMPLATE_NAME "Smart Plant Irritation system using NODEMCU"
-#define BLYNK_AUTH_TOKEN    "bJvtAiyMKhHbAplrFU02qA-XGtE6hKKR"
+#define BLYNK_TEMPLATE_ID   "template id"
+#define BLYNK_TEMPLATE_NAME "template name"
+#define BLYNK_AUTH_TOKEN    "authtoken"
 
 #define BLYNK_PRINT Serial
 
@@ -17,8 +17,8 @@
 // 1. WIFI CONFIGURATION
 // =================================================
 
-char ssid[] = "NODEMCU";
-char pass[] = "00001111";
+char ssid[] = "wifiname";
+char pass[] = "password";
 
 // =================================================
 // 2. SENSOR PINS
@@ -63,7 +63,7 @@ BlynkTimer timer;
 // 5. WEATHER CONFIGURATION
 // =================================================
 
-String apiKey = "2b6cad5c2f0b13dc7a782bf6ce5a99a0";
+String apiKey = "weatherapi key";
 
 const char* weatherURL =
 "https://api.openweathermap.org/data/2.5/forecast?lat=17.9927&lon=79.5403&appid=";
